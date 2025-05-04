@@ -1,0 +1,2 @@
+{"id":"desk-001","image":"images/desk.jpg","turns":[{"role":"user","text":"What objects are on the desk?"},{"role":"assistant","text":"There is a laptop and a mug."},{"role":"user","text":"What color is the mug?"}],"answer":["white","a white mug"],"negatives":["black","red"],"tags":["grounding","context"]}
+{"id":"street-002","image":"images/street.jpg","turns":[{"role":"user","text":"Is there a bicycle in the image?"}],"answer":"not enough information","negatives":["yes","no"],"tags":["refusal"]}

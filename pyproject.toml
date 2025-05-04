@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mm-dialog-bench"
+version = "0.1.0"
+description = "Lightweight multimodal dialogue benchmark utilities"
+requires-python = ">=3.9"
+dependencies = ["pydantic>=2.0", "typer>=0.9", "rich>=13.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+mmdb = "mm_dialog_bench.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
