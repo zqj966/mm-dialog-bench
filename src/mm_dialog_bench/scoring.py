@@ -69,9 +69,7 @@ class ScoreSummary:
             lines.extend(["## Breakdown by tag", "", "| Tag | Count | EM | F1 |", "|---|---:|---:|---:|"])
             for tag, row in sorted(self.by_tag.items()):
                 lines.append(f"| {tag} | {int(row['count'])} | {row['exact_match']:.3f} | {row['token_f1']:.3f} |")
-        return "
-".join(lines) + "
-"
+        return "\n".join(lines) + "\n"
 
 
 def score_dataset(examples: list[DialogExample], predictions: dict[str, str]) -> ScoreSummary:
