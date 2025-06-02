@@ -32,5 +32,4 @@ def write_jsonl(path: str | Path, rows: Iterable[dict]) -> None:
     out.parent.mkdir(parents=True, exist_ok=True)
     with out.open("w", encoding="utf-8") as handle:
         for row in rows:
-            handle.write(json.dumps(row, ensure_ascii=False) + "
-")
+            handle.write(json.dumps(row, ensure_ascii=False) + "\n")
